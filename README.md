@@ -66,15 +66,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasaJaber&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
 </div>
 
-<br/>
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YasaJaber&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&area_color=00BFFF" width="97%" />
-</div>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YasaJaber&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=4&margin-w=15" />
-</div>
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer" />
 </div>
