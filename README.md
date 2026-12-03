@@ -45,12 +45,38 @@
 <br clear="both"/>
 <br/>
 
+<h3 align="center">Featured Projects</h3>
+<br/>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Church Management System</h4>
+      <p>A church management system for Sunday Schools with full Arabic and RTL support: multi-role accounts (admin, service leader, teacher, servant), class and children records, child and servant attendance tracking, pastoral care, and analytics with Excel and PDF exports. Built for Saint George Church.</p>
+      <p><b>Tech:</b> Next.js 14, React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, JWT, Cloudinary</p>
+      <p><a href="https://github.com/YasaJaber/Church-Management-System">Repository</a> &middot; <a href="https://church-management-system-1-i51l.onrender.com">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Tamkeen E-Learning Platform</h4>
+      <p>A multi-tenant e-learning platform in Arabic for the Tamkeen learning center: a page and dashboard for each teacher, a central admin panel, a student portal with course subscriptions activated by code, and secure video streaming with signed tokens. Contributor; the repository lives under the CenterTamkeen organization.</p>
+      <p><b>Tech:</b> Next.js (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL, Auth, RLS), Bunny Stream, Vercel</p>
+      <p><a href="https://github.com/CenterTamkeen/Center-Tamkeen">Repository</a></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <h3 align="center">Tech Stack & Tools</h3>
 <br/>
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,html,css,nodejs,express,mongodb,postgres,supabase,git,wordpress,python,figma,ps,vscode,github,vercel&perline=8" />
-  </a>
+  <p><b>Frontend</b></p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,html,css" alt="Frontend" />
+  <p><b>Backend</b></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+  <p><b>Database</b></p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" alt="Database" />
+  <p><b>Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=git,wordpress,python,figma,ps,vscode,github,vercel&perline=8" alt="Tools" />
 </div>
 
 <br/><br/>
@@ -77,6 +103,20 @@
 <div align="center">
   <img src="./assets/snake.svg" width="96%" alt="Snake eating my contributions" />
 </div>
+
+<h3 align="center">Let's Connect</h3>
+<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yasa-jaber" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-yasa--jaber-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yasajaber@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yasajaber%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://yasajaber.me" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-yasajaber.me-00BFFF?style=for-the-badge&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer" />
