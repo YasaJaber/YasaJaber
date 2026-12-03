@@ -49,7 +49,7 @@
 <br/>
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,html,css,nodejs,express,mongodb,postgres,supabase,git,wordpress,php,python,figma,ps,vscode,github,vercel&perline=8" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,html,css,nodejs,express,mongodb,postgres,supabase,git,wordpress,python,figma,ps,vscode,github,vercel&perline=8" />
   </a>
 </div>
 
