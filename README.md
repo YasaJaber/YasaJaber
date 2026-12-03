@@ -27,25 +27,25 @@
 <div>
   <img align="right" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="coding gif" width="320"/>
 
-  <h3>👨‍💻 A Little About Me</h3>
+  <h3>A Little About Me</h3>
 
   <p>
     I'm a <b>Full Stack Developer</b> based in <b>Sohag, Egypt</b>. I build web applications from the interface to the database: React and Next.js on the front end, Node.js and Express with MongoDB, PostgreSQL and Supabase on the back end. I also work with WordPress and design.
   </p>
 
   <ul>
-    <li>🎓 Studying <b>Information Technology</b> at EELU.</li>
-    <li>⚡ <b>Core Skills:</b> Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Supabase, WordPress.</li>
-    <li>🎨 <b>Creative Side:</b> UI/UX Design, Adobe Photoshop, Figma.</li>
-    <li>🌍 <b>Portfolio:</b> <a href="https://yasajaber.me">yasajaber.me</a></li>
-    <li>📫 <b>Get in touch:</b> <a href="mailto:yasajaber@gmail.com">yasajaber@gmail.com</a></li>
+    <li>Studying <b>Information Technology</b> at EELU.</li>
+    <li><b>Core Skills:</b> Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Supabase, WordPress.</li>
+    <li><b>Creative Side:</b> UI/UX Design, Adobe Photoshop, Figma.</li>
+    <li><b>Portfolio:</b> <a href="https://yasajaber.me">yasajaber.me</a></li>
+    <li><b>Get in touch:</b> <a href="mailto:yasajaber@gmail.com">yasajaber@gmail.com</a></li>
   </ul>
 </div>
 
 <br clear="both"/>
 <br/>
 
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
+<h3 align="center">Tech Stack & Tools</h3>
 <br/>
 <div align="center">
   <a href="https://skillicons.dev">
@@ -55,7 +55,7 @@
 
 <br/><br/>
 
-<h3 align="center">📈 GitHub Analytics</h3>
+<h3 align="center">GitHub Analytics</h3>
 <br/>
 <div align="center">
   <img src="./assets/profile-details.svg" width="96%" alt="GitHub profile details" />
@@ -73,7 +73,7 @@
 
 <br/>
 
-<h3 align="center">🐍 My Contribution Snake</h3>
+<h3 align="center">My Contribution Snake</h3>
 <div align="center">
   <img src="./assets/snake.svg" width="96%" alt="Snake eating my contributions" />
 </div>
