@@ -72,7 +72,15 @@
   <p><b>Frontend</b></p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,html,css" alt="Frontend" />
   <p><b>Backend</b></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST_APIs-6DB33F?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Multer-F46519?style=for-the-badge" alt="Multer" />
+  <img src="https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge" alt="Nodemailer" />
   <p><b>Database</b></p>
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" alt="Database" />
   <p><b>Tools</b></p>
