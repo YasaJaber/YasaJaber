@@ -57,9 +57,9 @@
     </td>
     <td width="50%" valign="top">
       <h4>Tamkeen E-Learning Platform</h4>
-      <p>A multi-tenant e-learning platform in Arabic for the Tamkeen learning center: a page and dashboard for each teacher, a central admin panel, a student portal with course subscriptions activated by code, and secure video streaming with signed tokens. Contributor; the repository lives under the CenterTamkeen organization.</p>
+      <p>A multi-tenant e-learning platform in Arabic for the Tamkeen learning center: a page and dashboard for each teacher, a central admin panel, a student portal with course subscriptions activated by code, and secure video streaming with signed tokens. Co-built with Mohamed Abdelnaser; a private company project.</p>
       <p><b>Tech:</b> Next.js (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL, Auth, RLS), Bunny Stream, Vercel</p>
-      <p><a href="https://github.com/CenterTamkeen/Center-Tamkeen">Repository</a></p>
+      <p><a href="https://www.tamkeeen.online/">Live demo</a></p>
     </td>
   </tr>
 </table>
