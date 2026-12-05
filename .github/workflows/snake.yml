@@ -17,6 +17,28 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+      - name: Add month labels
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+          t = dt.datetime.utcnow().date()
+          last = t - dt.timedelta(days=(t.weekday() + 1) % 7)
+          labels, prev = [], None
+          for i in range(53):
+              d = last - dt.timedelta(weeks=52 - i)
+              if d.month != prev:
+                  labels.append((i, M[d.month - 1]))
+                  prev = d.month
+          if len(labels) > 1 and labels[1][0] - labels[0][0] < 3:
+              labels = labels[1:]
+          for name, color in (("github-snake.svg", "#57606a"), ("github-snake-dark.svg", "#8b949e")):
+              p = "dist/" + name
+              s = open(p).read()
+              txt = "".join('<text x="%d" y="-8" fill="%s" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">%s</text>' % (2 + 16 * i, color, m) for i, m in labels)
+              k = s.rindex("</svg>")
+              open(p, "w").write(s[:k] + txt + s[k:])
+          PY
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
