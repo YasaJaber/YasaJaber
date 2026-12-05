@@ -109,7 +109,7 @@
 
 <h3 align="center">My Contribution Snake</h3>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YasaJaber/YasaJaber/output/github-snake.svg" width="96%" alt="Snake eating my contributions" />
+  <img src="https://raw.githubusercontent.com/YasaJaber/YasaJaber/output/github-snake-dark.svg" width="96%" alt="Snake eating my contributions" />
 </div>
 
 <h3 align="center">Let's Connect</h3>
