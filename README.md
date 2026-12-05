@@ -92,24 +92,24 @@
 <h3 align="center">GitHub Analytics</h3>
 <br/>
 <div align="center">
-  <img src="./assets/profile-details.svg" width="96%" alt="GitHub profile details" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="96%" alt="GitHub profile details" />
 </div>
 <br/>
 <div align="center">
-  <img src="./assets/stats.svg" width="48%" alt="GitHub stats" />
-  <img src="./assets/repos-per-language.svg" width="48%" alt="Top languages by repo" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Top languages by repo" />
 </div>
 <br/>
 <div align="center">
-  <img src="./assets/most-commit-language.svg" width="48%" alt="Top languages by commit" />
-  <img src="./assets/productive-time.svg" width="48%" alt="Commits by time of day" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Top languages by commit" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" alt="Commits by time of day" />
 </div>
 
 <br/>
 
 <h3 align="center">My Contribution Snake</h3>
 <div align="center">
-  <img src="./assets/snake.svg" width="96%" alt="Snake eating my contributions" />
+  <img src="https://raw.githubusercontent.com/YasaJaber/YasaJaber/output/github-snake.svg" width="96%" alt="Snake eating my contributions" />
 </div>
 
 <h3 align="center">Let's Connect</h3>
