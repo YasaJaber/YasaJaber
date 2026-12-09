@@ -62,6 +62,14 @@
       <p><a href="https://www.tamkeeen.online/">Live demo</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Pharma Finder (Graduation Project)</h4>
+      <p>Graduation project for a pharmacy medicine finder: a patient sends one request, eligible pharmacies answer with a reservation window, and the patient picks one.</p>
+      <p><b>Tech:</b> Next.js, TypeScript, Tailwind, Express, Prisma, PostgreSQL</p>
+      <p><a href="https://github.com/GraduationProject-oss/GraduationProject">Repository</a></p>
+    </td>
+  </tr>
 </table>
 
 <br/>
